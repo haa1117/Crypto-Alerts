@@ -1,2 +1,2 @@
-# Crypto Alerts
+# Crypto Alert
 Crypto Tracker
